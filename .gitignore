@@ -2,7 +2,6 @@ node_modules/
 client/node_modules/
 server/node_modules/
 
-.env
 server/.env
 
 # Build files
@@ -12,9 +11,7 @@ client/dist/
 # OS files
 .DS_Store
 Thumbs.db
-.env
-.env.*
 /dist
 logs
 *.log
-.vscode/
+config.bat
